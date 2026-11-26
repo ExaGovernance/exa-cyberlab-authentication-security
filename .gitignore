@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pcap
+*.pcapng
+*.key
+*.pem
+*.qcow2
+*.fd
+ftp-lab-passwords.txt
+raw/
+private/

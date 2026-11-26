@@ -1,0 +1,5 @@
+Transcrição sanitizada da saída do terminal; valores das senhas omitidos.
+Medusa v2.3
+2026-11-26 12:26:23 ACCOUNT CHECK: [ftp] Host: 192.168.100.20 (1 of 1, 0 complete) User: labftp (1 of 1, 0 complete) Password: [REDACTED] (1 of 1 complete)
+2026-11-26 12:26:46 ACCOUNT CHECK: [ftp] Host: 192.168.100.20 (1 of 1, 0 complete) User: labftp (1 of 1, 0 complete) Password: [REDACTED] (1 of 1 complete)
+2026-11-26 12:26:46 ACCOUNT FOUND: [ftp] Host: 192.168.100.20 User: labftp Password: [REDACTED] [SUCCESS]

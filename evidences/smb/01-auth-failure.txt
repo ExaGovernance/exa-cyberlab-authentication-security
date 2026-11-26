@@ -1,0 +1,3 @@
+Transcrição da saída do terminal.
+Password for [WORKGROUP\labsmb]:
+session setup failed: NT_STATUS_LOGON_FAILURE

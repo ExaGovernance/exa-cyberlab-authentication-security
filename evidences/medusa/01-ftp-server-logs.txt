@@ -1,0 +1,4 @@
+Transcrição dos registros do servidor apresentados no terminal.
+Thu Nov 26 10:22:04 2026 [pid 4853] [labftp] OK LOGIN: Client "192.168.100.10"
+Thu Nov 26 10:26:24 2026 [pid 4866] [labftp] FAIL LOGIN: Client "192.168.100.10"
+Thu Nov 26 10:26:48 2026 [pid 4869] [labftp] OK LOGIN: Client "192.168.100.10"
